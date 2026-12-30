@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Holidays//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas MENA JO 2027
+BEGIN:VEVENT
+UID:jo-independence-day-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:День незалежності Йорданії
+DESCRIPTION:Дата в календарі Центрального бан
+ ку Йорданії на 2027 рік.
+URL:https://www.cbj.gov.jo/ebv4.0/root_storage/en/eb_list_page/banks_holida
+ ys_2027.pdf
+END:VEVENT
+END:VCALENDAR
