@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Sports//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas Sport BH
+BEGIN:VEVENT
+UID:bh-afc2027-opening@lifecycleatlas.app
+DTSTAMP:20261230T145052Z
+DTSTART;VALUE=DATE:20271223
+SUMMARY:Кубок Азії 2027 — запланований старт
+DESCRIPTION:AFC оголосила період 23.12.2027–21.01.2028. Н
+ ові дати подаються на схвалення FIFA. Розк
+ лад окремих матчів очікується. Джерело ht
+ tps://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update
+ -afc-asian-cup-saudi-arabia-2027%E2%84%A2
+URL:https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-u
+ pdate-afc-asian-cup-saudi-arabia-2027%E2%84%A2
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
