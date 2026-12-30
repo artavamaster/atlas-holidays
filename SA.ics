@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Holidays//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas MENA SA 2027
+BEGIN:VEVENT
+UID:sa-founding-day-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:День заснування Саудівської Аравії
+DESCRIPTION:Дата свята. Окреме рішення про вих
+ ідний звіряйте з офіційним оголошенням.
+URL:https://sama.gov.sa/en-US/Supervision/Pages/holidayschedules.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-national-day-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Національний день Саудівської Араві
+ ї
+DESCRIPTION:Дата свята. Окреме рішення про вих
+ ідний звіряйте з офіційним оголошенням.
+URL:https://sama.gov.sa/en-US/Supervision/Pages/holidayschedules.aspx
+END:VEVENT
+END:VCALENDAR
