@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Sports//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas Sport MA
+BEGIN:VEVENT
+UID:ma-afcon2027-q56@lifecycleatlas.app
+DTSTAMP:20261230T145052Z
+DTSTART;VALUE=DATE:20270322
+SUMMARY:Кваліфікація Кубка африканських нац
+ ій — старт вікна
+DESCRIPTION:Вікно CAF 22–30 березня 2027\, тури 5 і 6. 
+ Ця позначка показує початок вікна. Джере
+ ло https://www.cafonline.com/afcon/news/six-nations-book-totalenergies-c
+ af-afcon-pamoja-2027-places-as-matchday-4-concludes/
+URL:https://www.cafonline.com/afcon/news/six-nations-book-totalenergies-caf
+ -afcon-pamoja-2027-places-as-matchday-4-concludes/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-afcon2027-finals@lifecycleatlas.app
+DTSTAMP:20261230T145052Z
+DTSTART;VALUE=DATE:20270619
+SUMMARY:Кубок африканських націй 2027 — старт 
+ турніру
+DESCRIPTION:CAF оголосила турнір 19.06–17.07.2027. Мар
+ окко кваліфікувалося. Позначка показує 
+ старт турніру. Джерело https://www.cafonline.com/afcon/
+ news/kenya-tanzania-and-uganda-to-each-host-an-opening-ceremony-at-the-his
+ toric-totalenergies-caf-afcon-pamoja-2027/
+URL:https://www.cafonline.com/afcon/news/kenya-tanzania-and-uganda-to-each-
+ host-an-opening-ceremony-at-the-historic-totalenergies-caf-afcon-pamoja-20
+ 27/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
