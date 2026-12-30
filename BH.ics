@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Holidays//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas MENA BH 2027
+BEGIN:VEVENT
+UID:bh-new-year-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Новий рік
+DESCRIPTION:Фіксовані дати свята. Графік вихід
+ них на 2027 рік звірте окремо.
+URL:https://www.bahrain.bh/wps/portal/en/BNP/HomeNationalPortal/ContentDeta
+ ilsPage/%21ut/p/z0/lY29DoIwGEVfBQfmln8cRRKRBEUHg13IBzRQwRZKJT6-OJgYBhPHe3L
+ vPYigDBEOE6tBMcGhm_OVuLmxd3DkbzFOQ9vEp8v67AaJgZOdhWJEfhfmB3YbBrJBpBRc0adCW
+ 7pBZYdm__KlISJdhrwSlPiIdk4M0k7UPQNelaOOq7YWIqJyu8l6ltSOF29egGenCVU/
+END:VEVENT
+BEGIN:VEVENT
+UID:bh-national-day-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271218
+SUMMARY:Національний день Бахрейну
+DESCRIPTION:Фіксовані дати свята. Графік вихід
+ них на 2027 рік звірте окремо.
+URL:https://www.bahrain.bh/wps/portal/en/BNP/HomeNationalPortal/ContentDeta
+ ilsPage/%21ut/p/z0/lY29DoIwGEVfBQfmln8cRRKRBEUHg13IBzRQwRZKJT6-OJgYBhPHe3L
+ vPYigDBEOE6tBMcGhm_OVuLmxd3DkbzFOQ9vEp8v67AaJgZOdhWJEfhfmB3YbBrJBpBRc0adCW
+ 7pBZYdm__KlISJdhrwSlPiIdk4M0k7UPQNelaOOq7YWIqJyu8l6ltSOF29egGenCVU/
+END:VEVENT
+END:VCALENDAR
