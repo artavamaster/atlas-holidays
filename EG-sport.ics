@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Sports//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas Sport EG
+BEGIN:VEVENT
+UID:eg-afcon2027-q56@lifecycleatlas.app
+DTSTAMP:20261230T145052Z
+DTSTART;VALUE=DATE:20270322
+SUMMARY:Кваліфікація Кубка африканських нац
+ ій — старт вікна
+DESCRIPTION:Вікно CAF 22–30 березня 2027\, тури 5 і 6. 
+ Ця позначка показує початок вікна. Джере
+ ло https://www.cafonline.com/afcon/news/six-nations-book-totalenergies-c
+ af-afcon-pamoja-2027-places-as-matchday-4-concludes/
+URL:https://www.cafonline.com/afcon/news/six-nations-book-totalenergies-caf
+ -afcon-pamoja-2027-places-as-matchday-4-concludes/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
