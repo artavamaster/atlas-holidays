@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Holidays//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas MENA MA 2027
+BEGIN:VEVENT
+UID:ma-new-year-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Новий рік
+DESCRIPTION:Дата свята. Окреме рішення про вих
+ ідний звіряйте з офіційним оголошенням.
+URL:https://maroc.ma/en/morocco/religious-and-national-holidays
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-independence-manifesto-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Річниця Маніфесту незалежності
+DESCRIPTION:Дата свята. Окреме рішення про вих
+ ідний звіряйте з офіційним оголошенням.
+URL:https://maroc.ma/en/morocco/religious-and-national-holidays
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-amazigh-new-year-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Амазигський Новий рік
+DESCRIPTION:Дата свята. Окреме рішення про вих
+ ідний звіряйте з офіційним оголошенням.
+URL:https://maroc.ma/en/morocco/religious-and-national-holidays
+END:VEVENT
+END:VCALENDAR
