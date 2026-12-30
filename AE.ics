@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Holidays//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas MENA AE 2027
+BEGIN:VEVENT
+UID:ae-new-year-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Новий рік
+DESCRIPTION:Дата свята. Окреме рішення про вих
+ ідний звіряйте з офіційним оголошенням.
+URL:https://u.ae/information-and-services/public-holidays-and-religious-aff
+ airs/public-holidays
+END:VEVENT
+BEGIN:VEVENT
+UID:ae-national-day-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271204
+SUMMARY:Національний день ОАЕ
+DESCRIPTION:Дата свята. Окреме рішення про вих
+ ідний звіряйте з офіційним оголошенням.
+URL:https://u.ae/information-and-services/public-holidays-and-religious-aff
+ airs/public-holidays
+END:VEVENT
+END:VCALENDAR
