@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lifecycle Atlas//MENA Holidays//UK
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Atlas MENA EG 2027
+BEGIN:VEVENT
+UID:eg-coptic-christmas-2027@lifecycleatlas.app
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Коптське Різдво
+DESCRIPTION:Щорічна дата свята. Оголошення про
+  вихідний на 2027 рік ще потрібно звірити.
+URL:https://sis.gov.eg/en/egypt/society/days-and-occasions/christmas-in-egy
+ pt/
+END:VEVENT
+END:VCALENDAR
